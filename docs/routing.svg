@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="352" viewBox="0 0 1060 352" role="img" aria-labelledby="title desc">
+  <title id="title">Как AudioRedirector дублирует звук</title>
+  <desc id="desc">Динамики воспроизводят звук Windows. AudioRedirector захватывает этот поток через WASAPI и отправляет копии в наушники и на колонку.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1b1b25"/>
+      <stop offset="1" stop-color="#101017"/>
+    </linearGradient>
+    <linearGradient id="router" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#483474"/>
+      <stop offset="1" stop-color="#282038"/>
+    </linearGradient>
+  </defs>
+  <rect width="1060" height="352" rx="26" fill="url(#background)"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g fill="#c1bcd0" font-weight="600" font-size="16" letter-spacing="2">
+      <text x="38" y="46">ОСНОВНОЙ ВЫХОД</text>
+      <text x="412" y="46">КОПИЯ ЗВУКА</text>
+      <text x="774" y="46">ЕЩЁ ДВА ВЫХОДА</text>
+    </g>
+    <g stroke="#484455" fill="#22222e" stroke-width="1.5">
+      <rect x="34" y="95" width="260" height="196" rx="21"/>
+      <rect x="364" y="95" width="310" height="196" rx="21" fill="url(#router)" stroke="#a589ed"/>
+      <rect x="746" y="75" width="280" height="102" rx="21"/>
+      <rect x="746" y="209" width="280" height="102" rx="21"/>
+    </g>
+    <g fill="none" stroke="#ba9bff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M296 193H351m-10-10 10 10-10 10"/>
+      <path d="M676 193H694Q709 193 709 178V141Q709 126 724 126H734m-10-10 10 10-10 10"/>
+      <path d="M694 193Q709 193 709 208V245Q709 260 724 260H734m-10-10 10 10-10 10"/>
+      <circle cx="706" cy="193" r="5" fill="#ba9bff"/>
+    </g>
+    <g fill="none" stroke="#d7c5ff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M132 144H144L160 130V186L144 172H132Z M172 145Q185 158 172 171 M182 134Q205 158 182 182"/>
+      <path d="M459 154V162M471 144V172M483 151V165M495 131V185M507 140V176M519 150V166M531 124V192M543 138V178M555 149V167M567 141V175M579 154V162" stroke="#eadfff" stroke-width="6"/>
+      <path d="M777 136V125a22 22 0 0 1 44 0V136M777 124H786V145H782Q777 145 777 140ZM821 124H812V145H816Q821 145 821 140Z"/>
+      <rect x="782" y="236" width="34" height="48" rx="6"/>
+      <circle cx="799" cy="268" r="8" stroke-width="3.5"/>
+      <circle cx="799" cy="248" r="3" fill="#d7c5ff" stroke="none"/>
+    </g>
+    <g font-size="27" font-weight="600" fill="#faf8ff">
+      <text x="164" y="227" text-anchor="middle">Динамики</text>
+      <text x="519" y="227" text-anchor="middle">AudioRedirector</text>
+      <text x="847" y="135">Наушники</text>
+      <text x="847" y="269">Колонка</text>
+    </g>
+    <g font-size="20" text-anchor="middle" fill="#d6d1e4">
+      <text x="164" y="258">По умолчанию</text>
+      <text x="519" y="258">WASAPI loopback</text>
+    </g>
+  </g>
+</svg>
